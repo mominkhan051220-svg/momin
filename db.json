@@ -1,0 +1,16 @@
+{
+  "products": [],
+  "customers": [],
+  "sales": [],
+  "expenses": [],
+  "suppliers": [],
+  "transactions": [],
+  "categories": [],
+  "users": [],
+  "smsLogs": [],
+  "business": {
+    "name": "Smart Business",
+    "currency": "BDT",
+    "theme": "light"
+  }
+}
